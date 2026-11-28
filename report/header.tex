@@ -1,0 +1,21 @@
+\usepackage{fancyhdr}
+\usepackage{float}
+\usepackage{titlesec}
+\definecolor{PrimeInk}{HTML}{122236}
+\definecolor{PrimeTeal}{HTML}{116984}
+\definecolor{PrimeGray}{HTML}{516375}
+\AtBeginDocument{\hypersetup{pdftitle={Prime Proposal — Final Report},
+            pdfsubject={Finite solutions and experimental results},
+            colorlinks=true,linkcolor=PrimeTeal,urlcolor=PrimeTeal}}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{PrimeGray}CREATION ARTIFICIAL INTELLIGENCE}
+\fancyhead[R]{\small\sffamily\color{PrimeGray}PRIME PROPOSAL}
+\fancyfoot[L]{\small\sffamily\color{PrimeGray}Final technical report}
+\fancyfoot[R]{\small\sffamily\color{PrimeTeal}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\titleformat{\section}{\Large\bfseries\sffamily\color{PrimeInk}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries\sffamily\color{PrimeTeal}}{\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\sffamily\color{PrimeInk}}{\thesubsubsection}{0.6em}{}
+\setcounter{tocdepth}{1}
